@@ -1,0 +1,19 @@
+body{margin:0;font-family:var(--font-barlow),system-ui,sans-serif;color:#1F2937;background:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+h1,h2,h3{font-family:var(--font-barlow-condensed),system-ui,sans-serif;text-transform:uppercase;letter-spacing:.01em}
+a{color:#000000}a:hover{color:#0047AB}
+.nav a{color:#C9CED6;text-decoration:none}.nav a:hover{color:#FACC15}
+.btn{transition:filter .15s}.btn:hover{filter:brightness(1.1)}
+.btn:disabled{opacity:.6;cursor:wait!important}
+input,select,textarea{font:inherit}
+details summary{cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details[open] .faq-plus{transform:rotate(45deg)}
+.nav a,header .btn,header a[href^="tel"]{white-space:nowrap}
+.mbar{display:none}.show-sm{display:none}
+@media (max-width:1180px){.nav{display:none!important}}
+@media (max-width:900px){.nav{display:none!important}.hide-sm{display:none!important}.mbar{display:flex!important}.show-sm{display:inline-block!important}body{padding-bottom:64px}}
+img{max-width:100%}
+button{font-family:inherit}
+section,article{scroll-margin-top:100px}
